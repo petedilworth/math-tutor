@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "note": "Written each morning by .github/workflows/daily-data.yml. Until it runs, the site shows fixed examples.",
   "notes": [],
   "usdcad": 1.424,
@@ -10,10 +10,10 @@
   "bond10": 3.69,
   "policy": 2.5,
   "temp": {
-    "noon": 5.8,
-    "max": 6.8,
-    "min": -0.4,
-    "sunrise": "07:41",
+    "noon": 8.5,
+    "max": 9.5,
+    "min": 4.7,
+    "sunrise": "07:42",
     "sunset": "16:40"
   }
 }
