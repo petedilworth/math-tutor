@@ -5,14 +5,14 @@
   "usdcad": 1.4222,
   "eurcad": 1.5919,
   "gbpcad": 1.8841,
-  "usdcad30": 1.4298,
-  "bond5": 3.56,
-  "bond10": 3.79,
+  "usdcad30": 1.4291,
+  "bond5": 3.61,
+  "bond10": 3.84,
   "policy": 2.5,
   "temp": {
-    "noon": 3,
-    "max": 3,
-    "min": -0.1,
+    "noon": 2.3,
+    "max": 2.3,
+    "min": -0.5,
     "sunrise": "07:44",
     "sunset": "16:41"
   }
