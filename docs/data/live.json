@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "note": "Written each morning by .github/workflows/daily-data.yml. Until it runs, the site shows fixed examples.",
   "notes": [],
-  "usdcad": 1.4263,
-  "eurcad": 1.5883,
-  "gbpcad": 1.8796,
-  "usdcad30": 1.4326,
+  "usdcad": 1.4196,
+  "eurcad": 1.5912,
+  "gbpcad": 1.8824,
+  "usdcad30": 1.4317,
   "bond5": 3.61,
   "bond10": 3.84,
   "policy": 2.5,
   "temp": {
-    "noon": 2.5,
-    "max": 3.2,
-    "min": -1.5,
-    "sunrise": "07:45",
-    "sunset": "16:41"
+    "noon": 2.8,
+    "max": 4,
+    "min": -1.9,
+    "sunrise": "07:46",
+    "sunset": "16:42"
   }
 }
